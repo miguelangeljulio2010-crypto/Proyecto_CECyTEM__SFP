@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Página Web Informativa</title>
+    <link rel="icon" type="image/png" href="cecytem-logo.png">
+    <link rel="apple-touch-icon" href="Logo.png">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO PRINCIPAL (rediseñado) -->
+    <header>
+        <div class="encabezado-logos">
+            <div class="logo-tarjeta">
+                <img src="cecytem-logo.png" alt="Logo de CECyTEM">
+            </div>
+            <div class="encabezado-titulo">
+                <h1>MI PÁGINA WEB INFORMATIVA</h1>
+                <h2>¡Hola! Bienvenido a nuestro sitio web</h2>
+            </div>
+            <div class="logo-tarjeta">
+                <img src="Logo.png" alt="Logo del proyecto de plantas medicinales">
+            </div>
+        </div>
+
+        <div class="tarjetas-encabezado">
+            <article class="tarjeta-encabezado">
+                <h2>Bienvenida</h2>
+                <p>
+                    Te damos la más cordial bienvenida a este espacio digital. Aquí encontrarás información y contenido
+                    de uso educativo sobre el uso de plantas medicinales, mediante recursos tecnológicos y materiales audiovisuales.
+                    Esperamos que disfrutes tu visita y encuentres la información que buscas.
+                </p>
+            </article>
+            <article class="tarjeta-encabezado">
+                <h2>Propósito del proyecto</h2>
+                <p>
+                    Compartir conocimientos y ofrecer información de interés para todos los visitantes. Buscamos brindar un catálogo web
+                    estático que recopile los nombres, los usos y las propiedades de las plantas medicinales, así como recursos
+                    educativos y materiales audiovisuales relacionados con el tema.
+                </p>
+            </article>
+        </div>
+    </header>
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+    <nav aria-label="Navegación principal">
+        <a href="#informacion">Información</a>
+        <a href="#galeria">Galería</a>
+        <a href="#videos">Videos</a>
+        <a href="#contacto">Contacto</a>
+        <a href="Pag_1.html">Tabla Comparativa</a>
+        <a href="Pag_2.html">Galería completa</a>
+        <a href="Pag_3.html">Resumen del proyecto</a>
+    </nav>
+
+    <!-- CUADRO DE BÚSQUEDA -->
+    <section class="busqueda" aria-labelledby="titulo-busqueda">
+        <h2 id="titulo-busqueda">Buscar información</h2>
+        <form action="#informacion" method="get">
+            <input type="search" name="buscar" placeholder="Escribe lo que deseas buscar..." aria-label="Buscar información">
+            <button type="submit">Buscar</button>
+        </form>
+    </section>
+
+    <main>
+
+        <section id="inicio">
+            <h2>Inicio</h2>
+            <p>
+                Este sitio web tiene como propósito compartir los conocimientos necesarios sobre las plantas y ofrecer información de interés para todos los visitantes.
+            </p>
+            <img src="Img10.jpeg" alt="Imagen de bienvenida: plantas aromáticas" width="500">
+        </section>
+
+        <section id="informacion">
+            <h2>Información general</h2>
+            <h3>¿Qué encontrarás en esta página?</h3>
+            <p>
+                Encontrarás información que recopila los nombres, usos, métodos de preparación y propiedades de las plantas medicinales,
+                además de recursos educativos y materiales audiovisuales para evitar la falta de difusión del conocimiento tradicional mediante:
+            </p>
+            <ul>
+                <li>Introducción.</li>
+                <li>Plantas medicinales.</li>
+                <li>Galerías de imágenes.</li>
+                <li>Videos informativos.</li>
+                <li>Contenido multimedia.</li>
+            </ul>
+        </section>
+
+        <section id="galeria" class="galeria">
+            <h2>Galería de imágenes</h2>
+            <p>A continuación se presentan algunas imágenes que se relacionan con el proyecto.</p>
+            <div class="galeria-grid">
+                <figure><img src="Img1.jpeg" alt="Imagen 1 de la galería de plantas medicinales"><figcaption>Ruda</figcaption></figure>
+                <figure><img src="Img2.jpeg" alt="Imagen 2 de la galería de plantas medicinales"><figcaption>Albahaca</figcaption></figure>
+                <figure><img src="Img3.jpeg" alt="Imagen 3 de la galería de plantas medicinales"><figcaption>Perejil</figcaption></figure>
+                <figure><img src="Img4.jpeg" alt="Imagen 4 de la galería de plantas medicinales"><figcaption>Orégano</figcaption></figure>
+            </div>
+            <p><a class="boton" href="Pag_2.html">Ver galería completa</a></p>
+        </section>
+
+        <!-- SECCIÓN DE VIDEOS: cada video en su propio párrafo -->
+        <section id="videos">
+            <h2>Videos multimedia</h2>
+
+            <div class="videos-lista">
+                <p class="video-parrafo">
+                    <span class="video-titulo">Video 1: Plantas recolectadas</span>
+                    <video controls preload="metadata">
+                        <source src="Plantas_rec.mp4" type="video/mp4">
+                        Tu navegador no puede reproducir este video.
+                    </video>
+                </p>
+
+                <p class="video-parrafo">
+                    <span class="video-titulo">Video 2: Primera parte</span>
+                    <video controls preload="metadata">
+                        <source src="Prim_parte.mp4" type="video/mp4">
+                        Tu navegador no puede reproducir este video.
+                    </video>
+                </p>
+            </div>
+        </section>
+
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <p>Gracias por visitar nuestra página web. Esperamos que la información presentada haya sido de utilidad y de fácil comprensión.</p>
+            <p>¡Vuelve pronto!</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>
+            © Proyecto PAEC CECyTEM, todos los derechos reservados por el autor.
+            Elaborado por el equipo de desarrollo del 3er semestre de la carrera de Técnico en Programación.
+        </p>
+    </footer>
+
+</body>
+</html>
